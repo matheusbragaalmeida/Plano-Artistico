@@ -1,3 +1,138 @@
+<a name="plano-artistico"></a>
+
+<p align="center">
+  <a href="#capas"><strong>CAPAS DE ÁLBUNS</strong></a> &nbsp; / &nbsp; <a href="#colagens"><strong>COLAGENS</strong></a> &nbsp; / &nbsp; <a href="#comerciais"><strong>ARTES COMERCIAIS</strong></a>
+</p>
+
+<a name="capas"></a>
+
+<img src="./portfolio/capas.svg" width="100%" alt="CAPAS DE ÁLBUNS">
+
+<p align="left">
+  <a href="./portfolio/originais/1.png?raw=true"><img src="./portfolio/miniaturas/item-1.svg" width="43%" alt="NAUF GREY - AGAIN"></a><br>
+  <strong>NAUF GREY - AGAIN</strong>
+</p>
+
+<p align="right">
+  <a href="./portfolio/originais/2.jpg?raw=true"><img src="./portfolio/miniaturas/item-2.svg" width="54%" alt="EXODUS"></a>
+  <a href="./portfolio/originais/3.png?raw=true"><img src="./portfolio/miniaturas/item-3.svg" width="21%" alt="Arte 3"></a><br>
+  <strong>EXODUS</strong>
+</p>
+
+<p align="left">
+  <a href="./portfolio/originais/4.png?raw=true"><img src="./portfolio/miniaturas/item-4.svg" width="52%" alt="AMOR DE MARTE"></a><br>
+  <strong>AMOR DE MARTE</strong>
+</p>
+
+<p align="right">
+  <a href="./portfolio/originais/5.png?raw=true"><img src="./portfolio/miniaturas/item-5.svg" width="49%" alt="MUITO BRILHO"></a>
+  <a href="./portfolio/originais/6.jpg?raw=true"><img src="./portfolio/miniaturas/item-6.svg" width="32%" alt="Arte 6"></a><br>
+  <strong>MUITO BRILHO</strong>
+</p>
+
+<p align="left">
+  <a href="./portfolio/originais/7.jpg?raw=true"><img src="./portfolio/miniaturas/item-7.svg" width="44%" alt="SLIP N SLIDE - AK CAMINO"></a><br>
+  <strong>SLIP N SLIDE - AK CAMINO</strong>
+</p>
+
+<p align="right">
+  <a href="./portfolio/originais/8.jpg?raw=true"><img src="./portfolio/miniaturas/item-8.svg" width="57%" alt="ROLETA RUSSA - PRINCÍPIO RACIONAL"></a>
+  <a href="./portfolio/originais/3_3_3.png?raw=true"><img src="./portfolio/miniaturas/item-3-3.svg" width="23%" alt="Arte 3_3_3"></a><br>
+  <strong>ROLETA RUSSA - PRINCÍPIO RACIONAL</strong>
+</p>
+
+<p align="left">
+  <a href="./portfolio/originais/10.jpg?raw=true"><img src="./portfolio/miniaturas/item-10.svg" width="47%" alt="MODELO DISPONÍVEL III"></a><br>
+  <strong>MODELO DISPONÍVEL III</strong>
+</p>
+
+<p align="right">
+  <a href="./portfolio/originais/11.jpg?raw=true"><img src="./portfolio/miniaturas/item-11.svg" width="56%" alt="TRIP TO THE MOON - LEOSOE X MAYYZO"></a><br>
+  <strong>TRIP TO THE MOON - LEOSOE X MAYYZO</strong>
+</p>
+
+<p align="left">
+  <a href="./portfolio/originais/9.jpg?raw=true"><img src="./portfolio/miniaturas/item-9.svg" width="41%" alt="MODELO DISPONÍVEL II"></a><br>
+  <strong>MODELO DISPONÍVEL II</strong>
+</p>
+
+<p align="right">
+  <a href="./portfolio/originais/12.jpg?raw=true"><img src="./artes/12.webp" width="54%" alt="WINE - FITZROY FT. SMV"></a><br>
+  <strong>WINE - FITZROY FT. SMV</strong>
+</p>
+
+<p align="left">
+  <a href="./portfolio/originais/13.jpg?raw=true"><img src="./artes/13.webp" width="44%" alt="MODELO DISPONÍVEL IV"></a><br>
+  <strong>MODELO DISPONÍVEL IV</strong>
+</p>
+
+<p align="right">
+  <a href="./portfolio/originais/14.jpg?raw=true"><img src="./portfolio/miniaturas/item-14.svg" width="55%" alt="OLD TINGS - ABRAX PHAETON"></a>
+  <a href="./portfolio/originais/smile.png?raw=true"><img src="./portfolio/miniaturas/item-smile.svg" width="16%" alt="Arte smile"></a><br>
+  <strong>OLD TINGS - ABRAX PHAETON</strong>
+</p>
+
+<p align="center">
+  <a href="./portfolio/originais/15.png?raw=true"><img src="./portfolio/miniaturas/item-15.svg" width="62%" alt="NOVA SINAPSE"></a><br>
+  <strong>NOVA SINAPSE</strong>
+</p>
+
+<a name="colagens"></a>
+
+<img src="./portfolio/colagens.svg" width="100%" alt="COLAGENS">
+
+<p align="right">
+  <a href="./portfolio/originais/16.jpg?raw=true"><img src="./portfolio/miniaturas/item-16.svg" width="52%" alt="++--+++---+++ SKI +---"></a><br>
+  <strong>++--+++---+++ SKI +---</strong>
+</p>
+
+<p align="left">
+  <a href="./portfolio/originais/17.jpg?raw=true"><img src="./portfolio/miniaturas/item-17.svg" width="58%" alt="JUMPMAN&amp;FLOWERS."></a><br>
+  <strong>JUMPMAN&amp;FLOWERS.</strong>
+</p>
+
+<a name="comerciais"></a>
+
+<img src="./portfolio/comerciais.svg" width="100%" alt="ARTES COMERCIAIS">
+
+<p align="right">
+  <a href="./portfolio/originais/26.jpg?raw=true"><img src="./artes/26.webp" width="76%" alt="BANNER"></a><br>
+  <strong>BANNER</strong>
+</p>
+
+<p align="left">
+  <a href="./portfolio/originais/19.jpg?raw=true"><img src="./portfolio/miniaturas/item-19.svg" width="69%" alt="LOGO"></a><br>
+  <strong>LOGO</strong>
+</p>
+
+<p align="right">
+  <a href="./portfolio/originais/27.jpg?raw=true"><img src="./portfolio/miniaturas/item-27.svg" width="45%" alt="FLYER"></a><br>
+  <strong>FLYER</strong>
+</p>
+
+<p align="left">
+  <a href="./portfolio/originais/29.jpg?raw=true"><img src="./portfolio/miniaturas/item-29.svg" width="56%" alt="FLYER"></a><br>
+  <strong>FLYER</strong>
+</p>
+
+<p align="center">
+  <a href="./portfolio/originais/28.jpg?raw=true"><img src="./artes/28.webp" width="88%" alt="BANNER"></a><br>
+  <strong>BANNER</strong>
+</p>
+
+<p align="left">
+  <a href="./portfolio/originais/23.jpg?raw=true"><img src="./portfolio/miniaturas/item-23.svg" width="49%" alt="FLYER"></a>
+  <a href="./portfolio/originais/3.png?raw=true"><img src="./artes/3.webp" width="19%" alt="Arte 3"></a><br>
+  <strong>FLYER</strong>
+</p>
+
+<p align="right">
+  <a href="./portfolio/originais/24.jpg?raw=true"><img src="./portfolio/miniaturas/item-24.svg" width="51%" alt="FLYER"></a><br>
+  <strong>FLYER</strong>
+</p>
+
+<p align="center"><a href="#plano-artistico">PLANO ARTÍSTICO. A WORLDWIDE OPERATION.</a></p>
+
 ```text
 
                                                                                                                                                         
